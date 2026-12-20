@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="276" viewBox="0 0 860 276" role="img" aria-labelledby="t d">
+<title id="t">Patent research workflow</title>
+<desc id="d">Invention disclosure, keywords and concepts, CPC/IPC classes, database search, citation analysis, claim analysis and a landscape report whose white space feeds new ideas.</desc>
+<defs><filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.5"/></filter></defs>
+<style>
+.flow{fill:none;stroke:#3b4261;stroke-width:2;stroke-dasharray:6 6;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+.chev{fill:none;stroke:#8089b3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.glow{fill:none;stroke-width:2;opacity:0;animation:glow 10.0s linear infinite}
+@keyframes glow{0%{opacity:0}3.5%{opacity:1}11%,100%{opacity:0}}
+.num{font:600 11px SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;fill:#565f89}
+.name{font:600 13.5px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#c0caf5}
+.sub{font:400 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#8089b3}
+.pill{font:600 11px SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;fill:#7dcfff}
+@media (prefers-reduced-motion:reduce){.flow,.glow{animation:none}.dot{display:none}}
+</style>
+<rect x=".5" y=".5" width="859" height="275" rx="16" fill="#1a1b27" stroke="#2f3549"/>
+<path class="flow" d="M113.5 67.0 L324.5 67.0 L535.5 67.0 L746.5 67.0 L746.5 209.0 L535.5 209.0 L324.5 209.0 L113.5 209.0 L113.5 67.0"/>
+<g class="dot"><circle r="9" fill="#7dcfff" opacity=".55" filter="url(#gl)"/><circle r="4" fill="#fff"/>
+<animateMotion dur="10.0s" repeatCount="indefinite" path="M113.5 67.0 L324.5 67.0 L535.5 67.0 L746.5 67.0 L746.5 209.0 L535.5 209.0 L324.5 209.0 L113.5 209.0 L113.5 67.0"/></g>
+<path class="chev" d="M-4 -5 L2 0 L-4 5" transform="translate(219.0 67.0) rotate(0)"/><path class="chev" d="M-4 -5 L2 0 L-4 5" transform="translate(430.0 67.0) rotate(0)"/><path class="chev" d="M-4 -5 L2 0 L-4 5" transform="translate(641.0 67.0) rotate(0)"/><path class="chev" d="M-4 -5 L2 0 L-4 5" transform="translate(746.5 138.0) rotate(90)"/><path class="chev" d="M-4 -5 L2 0 L-4 5" transform="translate(641.0 209.0) rotate(180)"/><path class="chev" d="M-4 -5 L2 0 L-4 5" transform="translate(430.0 209.0) rotate(180)"/><path class="chev" d="M-4 -5 L2 0 L-4 5" transform="translate(215.0 209.0) rotate(180)"/><path class="chev" d="M-4 -5 L2 0 L-4 5" transform="translate(113.5 138.0) rotate(270)"/>
+<g>
+<rect x="15.0" y="196.0" width="197.0" height="26" rx="13" fill="#1f2335" stroke="#7dcfff" stroke-opacity=".6"/>
+<text class="pill" x="113.5" y="213.0" text-anchor="middle">↺ white space → new ideas</text>
+</g>
+<g>
+<rect x="20.0" y="22" width="187.0" height="90" rx="12" fill="#1f2335" stroke="#2f3549"/>
+<rect x="34.0" y="22" width="159.0" height="3" rx="1.5" fill="#6E40C9"/>
+<rect class="glow" style="stroke:#6E40C9;animation-delay:-0.35s" x="20.0" y="22" width="187.0" height="90" rx="12"/>
+<circle cx="48.0" cy="50" r="15" fill="#6E40C9"/>
+<path fill="#fff" transform="translate(39.0 41) scale(.75)" d="M12 0L1.75 6v12L12 24l10.25-6V6zm-1.77 18l1.08-4.66-2.43-2.4L13.79 6l-1.08 4.67 2.41 2.38z"/>
+<text class="num" x="193.0" y="46" text-anchor="end">01</text>
+<text class="name" x="34.0" y="86">Invention Disclosure</text>
+<text class="sub" x="34.0" y="102">Understand the idea</text>
+</g><g>
+<rect x="231.0" y="22" width="187.0" height="90" rx="12" fill="#1f2335" stroke="#2f3549"/>
+<rect x="245.0" y="22" width="159.0" height="3" rx="1.5" fill="#8957E5"/>
+<rect class="glow" style="stroke:#8957E5;animation-delay:1.01s" x="231.0" y="22" width="187.0" height="90" rx="12"/>
+<circle cx="259.0" cy="50" r="15" fill="#8957E5"/>
+<path fill="#fff" transform="translate(250.0 41) scale(.75)" d="M4.91 0c-.9 0-1.64.73-1.64 1.64v20.73c0 .9.73 1.64 1.64 1.64H19.09c.9 0 1.64-.73 1.64-1.64V6.5h-6.5V0H4.91zm9.82 0v6h6l-6-6zM11.97 8.23c.22 0 .57.03.77.07.2.04.58.18.84.31.83.41 1.47 1.16 1.77 2.09.17.51.19 1.34.05 1.86a3.75 3.75 0 0 1-1.28 1.95l-.25.19h-1.87c-2.13 0-1.93.04-2.48-.49a3.35 3.35 0 0 1-.98-1.84c-.15-.77-.05-1.44.32-2.2.19-.4.3-.56.65-.9.68-.68 1.51-1.04 2.46-1.04zm-1.87 7.86h3.78v1.33h-3.78v-1.33z"/>
+<text class="num" x="404.0" y="46" text-anchor="end">02</text>
+<text class="name" x="245.0" y="86">Keywords &amp; Concepts</text>
+<text class="sub" x="245.0" y="102">Synonyms · concepts</text>
+</g><g>
+<rect x="442.0" y="22" width="187.0" height="90" rx="12" fill="#1f2335" stroke="#2f3549"/>
+<rect x="456.0" y="22" width="159.0" height="3" rx="1.5" fill="#3B5BDB"/>
+<rect class="glow" style="stroke:#3B5BDB;animation-delay:2.37s" x="442.0" y="22" width="187.0" height="90" rx="12"/>
+<circle cx="470.0" cy="50" r="15" fill="#3B5BDB"/>
+<path fill="#fff" transform="translate(461.0 41) scale(.75)" d="M11.37 1.94 10.36 1.2h1.25L12 0l.39 1.2h1.25l-1.01.74.39 1.21L12 2.4l-1.01.75Zm1.25 20.86.39 1.2L12 23.26l-1.01.74.39-1.2-1.01-.74h1.25L12 20.85l.39 1.21h1.25ZM1.64 12.8l-1.01.75.39-1.2L0 11.63h1.25l.39-1.2.39 1.2h1.26l-1.02.75.39 1.2-1.01-.75Zm5.81-9.47.39 1.2L6.82 3.8l-1.01.74.39-1.2L5.18 2.6h1.25l.39-1.2.39 1.2H8.46Zm-4.78 3.08.39-1.2.39 1.2h1.22l-1.01.75.39 1.2-1.02-.75L2 8.36l.39-1.2-1.01-.75ZM1.39 16.84h1.28l.39-1.2.39 1.2h1.22l-1.01.75.39 1.2-1.02-.74-1.02.74.39-1.2-1.01-.75Zm4.81 4.56-1.01-.73h1.25l.39-1.2.39 1.2H8.46l-1.01.73.39 1.2-1.01-.74-1.01.74Zm16.79-9.03.39 1.2-1.01-.75-1.03.75.39-1.2-1.02-.75H22l.39-1.2.39 1.2H24Zm-6.43-9.04L15.54 2.6h1.25l.39-1.2.39 1.2h1.25l-1.01.73.39 1.2L17.18 3.8l-1.01.74.39-1.2Zm4 3.07.39-1.2.39 1.2h1.25l-.99.75.39 1.2-1.01-.75-1.02.75.39-1.2-1.01-.75Zm.78 10.43h1.25l-.99.75.39 1.2-1.01-.74-1.02.74.39-1.2-1.01-.75h1.25l.39-1.2.39 1.2zm-2.51 3.83-1.01.73.39 1.2-1.01-.74-1.01.74.39-1.2-1.01-.73h1.25l.39-1.2.39 1.2z"/>
+<text class="num" x="615.0" y="46" text-anchor="end">03</text>
+<text class="name" x="456.0" y="86">CPC / IPC Classes</text>
+<text class="sub" x="456.0" y="102">Classification codes</text>
+</g><g>
+<rect x="653.0" y="22" width="187.0" height="90" rx="12" fill="#1f2335" stroke="#2f3549"/>
+<rect x="667.0" y="22" width="159.0" height="3" rx="1.5" fill="#4285F4"/>
+<rect class="glow" style="stroke:#4285F4;animation-delay:3.73s" x="653.0" y="22" width="187.0" height="90" rx="12"/>
+<circle cx="681.0" cy="50" r="15" fill="#4285F4"/>
+<path fill="#fff" transform="translate(672.0 41) scale(.75)" d="M12.48 10.92v3.28h7.84c-.24 1.84-.85 3.19-1.79 4.13-1.15 1.15-2.93 2.4-6.05 2.4-4.83 0-8.6-3.89-8.6-8.72s3.77-8.72 8.6-8.72c2.6 0 4.51 1.03 5.91 2.35l2.31-2.31C18.75 1.44 16.13 0 12.48 0 5.87 0 .31 5.39.31 12s5.56 12 12.17 12c3.57 0 6.27-1.17 8.37-3.36 2.16-2.16 2.84-5.21 2.84-7.67 0-.76-.05-1.47-.17-2.05H12.48z"/>
+<text class="num" x="826.0" y="46" text-anchor="end">04</text>
+<text class="name" x="667.0" y="86">Search Databases</text>
+<text class="sub" x="667.0" y="102">Espacenet · USPTO · WIPO</text>
+</g><g>
+<rect x="653.0" y="164" width="187.0" height="90" rx="12" fill="#1f2335" stroke="#2f3549"/>
+<rect x="667.0" y="164" width="159.0" height="3" rx="1.5" fill="#0A66C2"/>
+<rect class="glow" style="stroke:#0A66C2;animation-delay:4.65s" x="653.0" y="164" width="187.0" height="90" rx="12"/>
+<circle cx="681.0" cy="192" r="15" fill="#0A66C2"/>
+<path fill="#fff" transform="translate(672.0 183) scale(.75)" d="M5.24 13.77L0 9.5 12 0l12 9.5-5.24 4.27C17.55 11.25 14.98 9.5 12 9.5c-2.98 0-5.55 1.75-6.76 4.27zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/>
+<text class="num" x="826.0" y="188" text-anchor="end">05</text>
+<text class="name" x="667.0" y="228">Citation Analysis</text>
+<text class="sub" x="667.0" y="244">Forward · backward</text>
+</g><g>
+<rect x="442.0" y="164" width="187.0" height="90" rx="12" fill="#1f2335" stroke="#2f3549"/>
+<rect x="456.0" y="164" width="159.0" height="3" rx="1.5" fill="#D73A49"/>
+<rect class="glow" style="stroke:#D73A49;animation-delay:6.01s" x="442.0" y="164" width="187.0" height="90" rx="12"/>
+<circle cx="470.0" cy="192" r="15" fill="#D73A49"/>
+<path fill="#fff" transform="translate(461.0 183) scale(.75)" d="M10.81 11.57a.57.57 0 0 0-.08 1.12s1.4.46 3.79.66c1.92.16 4.09-.14 4.09-.14.84-.03.68-1.32-.14-1.14 0 0-2.13.26-3.85.12-2.28-.19-3.52-.6-3.52-.6a.65.65 0 0 0-.28-.03m0-2.85a.57.57 0 0 0-.08 1.12s1.4.46 3.79.66c1.92.16 4.09-.14 4.09-.14.84-.03.68-1.32-.14-1.14 0 0-2.13.26-3.85.12-2.28-.19-3.52-.6-3.52-.6a.65.65 0 0 0-.28-.03m0-2.85a.57.57 0 0 0-.08 1.12s1.4.46 3.79.66c1.92.15 4.09-.14 4.09-.14.84-.03.68-1.32-.14-1.14 0 0-2.13.26-3.85.12-2.28-.19-3.52-.6-3.52-.6a.65.65 0 0 0-.28-.03m0-2.85a.57.57 0 0 0-.08 1.12s1.4.47 3.79.66c1.92.15 4.09-.14 4.09-.14.84-.03.68-1.32-.14-1.14 0 0-2.13.26-3.85.12-2.28-.18-3.52-.6-3.52-.6a.6.6 0 0 0-.28-.03M6.81 0C3.81.02 2.69.94 2.69.94v22.39s1.09-.94 4.6-.8 4.23 1.38 8.55 1.46q.37.01.7.01c3.73 0 4.7-.67 4.7-.67l.06-22.82s-1.94.55-5.72.58S10.9.12 7.43.01A34 34 0 0 0 6.81 0m2.51 1.46s1.81.6 5.17.77c2.84.14 5.68-.28 5.68-.28v20.29s-1.44.76-5.04.5c-2.79-.2-5.86-1.25-5.86-1.25Zm-1.75.53c.72.05.72 1.1 0 1.16 0 0-.94 0-1.51.06-.96.1-1.62.45-1.62.45-.68.35-1.21-.66-.54-1.02 0 0 .85-.45 2.04-.57.69-.07 1.62-.08 1.62-.08m-.56 2.86c.32-.01.56 0 .56 0a.58.58 0 0 1 0 1.15s-.94 0-1.51.06c-.96.1-1.62.45-1.62.45-.66.29-1.16-.65-.54-1.03 0 0 .85-.45 2.04-.57.33-.04.74-.06 1.06-.07m.56 2.85c.71.06.71 1.1 0 1.16 0 0-.94 0-1.51.05-.96.1-1.62.45-1.62.45-.67.3-1.16-.65-.54-1.03 0 0 .85-.45 2.04-.57.68-.06 1.62-.06 1.62-.06"/>
+<text class="num" x="615.0" y="188" text-anchor="end">06</text>
+<text class="name" x="456.0" y="228">Claim Analysis</text>
+<text class="sub" x="456.0" y="244">Claim charts · novelty</text>
+</g><g>
+<rect x="231.0" y="164" width="187.0" height="90" rx="12" fill="#1f2335" stroke="#2f3549"/>
+<rect x="245.0" y="164" width="159.0" height="3" rx="1.5" fill="#2EA44F"/>
+<rect class="glow" style="stroke:#2EA44F;animation-delay:7.37s" x="231.0" y="164" width="187.0" height="90" rx="12"/>
+<circle cx="259.0" cy="192" r="15" fill="#2EA44F"/>
+<path fill="#fff" transform="translate(250.0 183) scale(.75)" d="M19.53 4.8c1.21 2.61.94 5.68-.41 8.17-1.1 2.05-2.74 3.74-4.1 5.61-.62.86-1.24 1.75-1.67 2.73-.14.33-.26.66-.38.99-.12.33-.22.67-.34 1.01-.11.31-.24.68-.63.69h-.01c-.47 0-.58-.53-.69-.89-.28-.87-.58-1.71-1.02-2.52-.51-.94-1.15-1.82-1.79-2.67L19.53 4.8zM8.54 7.71l-3.96 4.71c.72 1.54 1.82 2.86 2.87 4.18.25.31.49.62.74.94l4.98-5.92-.03.01c-1.74.6-3.69-.29-4.39-1.99a3.38 3.38 0 0 1-.21-.72c-.06-.44-.08-.76 0-1.2l0-.01zM5.49 3.15l0 0c-1.95 2.47-2.28 5.88-1.12 8.77l4.79-5.69-.06-.05-3.61-3.04zM14.66.44l-3.84 4.56a.29.29 0 0 1 .03-.01c1.6-.55 3.4.15 4.22 1.63.18.32.32.68.38 1.04.07.45.09.77.01 1.22l0 .02 3.84-4.56A8.38 8.38 0 0 0 14.67.44l-.01 0zM9.47 5.87L14.16.28l-.05-.01A8.31 8.31 0 0 0 11.99 0a8.44 8.44 0 0 0-6.17 2.77l-.02.02 3.67 3.08z"/>
+<text class="num" x="404.0" y="188" text-anchor="end">07</text>
+<text class="name" x="245.0" y="228">Landscape Report</text>
+<text class="sub" x="245.0" y="244">White-space map</text>
+</g>
+</svg>
